@@ -44,3 +44,15 @@ class Voiture:
         self.marque = marque
         self.kilometrage = kilometrage
         self.chauffeur = None
+
+def afficher_informations(self):
+    print(f"Voiture : {self.marque}")
+    print(f"Matricule : {self.matricule}")
+    print(f"Année : {self.annee}")
+    print(f"Kilométrage : {self.kilometrage}")
+    if self.chauffeur is not None:
+        print("Chauffeur attribué :")
+        print(f"  Nom : {self.chauffeur.prenom} {self.chauffeur.nom}")
+        print(f"  Numéro de permis : {self.chauffeur.numero_permis}")
+    else:
+        print("Aucun chauffeur attribué.")
