@@ -82,3 +82,8 @@ def main():
     e2.afficher_informations()
     v1.afficher_informations()
     v2.afficher_informations()
+    print("ETAPE 8 : Retrait de voiture")
+    e1.retirer_voiture()
+    print("Affichage après retrait")
+    e1.afficher_informations()
+    v1.afficher_informations()
