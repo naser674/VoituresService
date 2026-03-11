@@ -73,3 +73,12 @@ def main():
     v1.afficher_informations()
     v2.afficher_informations()
     v3.afficher_informations()
+    print(" Affectation de voitures")
+    e1.affecter_voiture(v1)
+    e2.affecter_voiture(v2)
+
+    print("Affichage après affectation")
+    e1.afficher_informations()
+    e2.afficher_informations()
+    v1.afficher_informations()
+    v2.afficher_informations()
