@@ -1,4 +1,4 @@
-class Employee:
+class Employe:
     def __init__(self, numero_permis, nom, prenom):
         self.numero_permis = numero_permis
         self.nom = nom
@@ -56,3 +56,11 @@ def afficher_informations(self):
         print(f"  Numéro de permis : {self.chauffeur.numero_permis}")
     else:
         print("Aucun chauffeur attribué.")
+def main():
+    e1 = Employe("P001", "Dupont", "Jean")
+    e2 = Employe("P002", "Martin", "Sophie")
+    e3 = Employe("P003", "Bernard", "Ali")
+
+    v1 = Voiture("AA-123-BB", 2020, "Peugeot", 45000)
+    v2 = Voiture("CC-456-DD", 2021, "Renault", 30000)
+    v3 = Voiture("EE-789-FF", 2019, "Toyota", 60000)
