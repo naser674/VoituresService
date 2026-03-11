@@ -64,3 +64,12 @@ def main():
     v1 = Voiture("AA-123-BB", 2020, "Peugeot", 45000)
     v2 = Voiture("CC-456-DD", 2021, "Renault", 30000)
     v3 = Voiture("EE-789-FF", 2019, "Toyota", 60000)
+    print("Affichage initial des employés")
+    e1.afficher_informations()
+    e2.afficher_informations()
+    e3.afficher_informations()
+
+    print("Affichage initial des voitures")
+    v1.afficher_informations()
+    v2.afficher_informations()
+    v3.afficher_informations()
